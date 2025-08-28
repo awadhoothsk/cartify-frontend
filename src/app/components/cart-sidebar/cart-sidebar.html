@@ -1,0 +1,9 @@
+<aside class="cart-sidebar">
+  <h3>Shopping Cart</h3>
+  <ul>
+    <li *ngFor="let item of items">
+      {{item.name}} (x{{item.qty}}) - ₹{{item.price * item.qty}}
+    </li>
+  </ul>
+  <button>Checkout</button>
+</aside>
